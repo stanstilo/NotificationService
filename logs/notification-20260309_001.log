@@ -1,0 +1,612 @@
+2026-03-09 09:55:25.305 +01:00 [INF] [1] NotificationService.Infrastructure.Data.DatabaseSeeder | Seeding database...
+2026-03-09 09:55:26.060 +01:00 [INF] [1] NotificationService.Infrastructure.Data.DatabaseSeeder | Database already seeded. Skipping.
+2026-03-09 09:55:26.067 +01:00 [INF] [1]  | All workers registered. Host running.
+2026-03-09 09:55:26.134 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | ScheduleRegistrationWorker started
+2026-03-09 09:55:26.264 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Registering 2 scheduled notification rules
+2026-03-09 09:55:26.273 +01:00 [ERR] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Invalid cron expression '0 0 18 * * 1' for rule 'Weekly Maintenance Reminder' — skipping
+System.FormatException: Support for specifying both a day-of-week AND a day-of-month parameter is not implemented.
+   at Quartz.CronExpression.BuildExpression(String expression)
+   at Quartz.CronExpression..ctor(String cronExpression)
+   at Quartz.CronExpression.ValidateExpression(String cronExpression)
+   at Quartz.CronScheduleBuilder.CronSchedule(String cronExpression)
+   at Quartz.CronScheduleTriggerBuilderExtensions.WithCronSchedule(TriggerBuilder triggerBuilder, String cronExpression, Action`1 action)
+   at NotificationService.Worker.Workers.ScheduleRegistrationWorker.RegisterScheduledJobsAsync(CancellationToken ct) in C:\Users\USER\Downloads\NotificationService\src\NotificationService.Worker\Workers\ScheduleRegistrationWorker.cs:line 89
+2026-03-09 09:55:26.285 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Scheduled rule 'Daily Health Report' ["eb536a2a-0cc2-4225-be2a-7a81b141e347"] cron='0 0 8 * * ?' tz=UTC
+2026-03-09 09:55:26.290 +01:00 [INF] [1] NotificationService.Worker.Workers.EventListenerWorker | EventListenerWorker started. Poll interval: 10s
+2026-03-09 09:55:26.294 +01:00 [INF] [1] NotificationService.Worker.Workers.HealthMonitorWorker | HealthMonitorWorker started. Interval: "00:01:00"
+2026-03-09 09:56:00.040 +01:00 [DBG] [5] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T08:56:00.0090010+00:00"
+2026-03-09 09:56:31.335 +01:00 [WRN] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 09:56:31.339 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 09:56:31.341 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 09:56:31.344 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 09:56:31.360 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 09:56:31.368 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 09:57:00.009 +01:00 [DBG] [11] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T08:57:00.0087589+00:00"
+2026-03-09 09:57:36.390 +01:00 [WRN] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 09:57:36.401 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 09:57:36.409 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 09:57:36.412 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 09:57:36.414 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 09:57:36.417 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 09:58:00.006 +01:00 [DBG] [15] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T08:58:00.0052396+00:00"
+2026-03-09 09:58:41.440 +01:00 [WRN] [3] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 09:58:41.447 +01:00 [INF] [3] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 09:58:41.451 +01:00 [INF] [3] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 09:58:41.453 +01:00 [INF] [3] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 09:58:41.456 +01:00 [INF] [3] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 09:58:41.458 +01:00 [INF] [3] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 09:59:00.001 +01:00 [DBG] [3] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T08:59:00.0010724+00:00"
+2026-03-09 09:59:52.634 +01:00 [WRN] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: No such host is known.
+2026-03-09 09:59:52.637 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 09:59:52.638 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 09:59:52.640 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 09:59:52.642 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 09:59:52.645 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:00:00.002 +01:00 [DBG] [15] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:00:00.0021931+00:00"
+2026-03-09 10:00:00.003 +01:00 [DBG] [21] NotificationService.Infrastructure.Jobs.ExpiryCleanupJob | ExpiryCleanupJob executing
+2026-03-09 10:00:26.308 +01:00 [INF] [15] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Registering 2 scheduled notification rules
+2026-03-09 10:00:26.318 +01:00 [ERR] [15] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Invalid cron expression '0 0 18 * * 1' for rule 'Weekly Maintenance Reminder' — skipping
+System.FormatException: Support for specifying both a day-of-week AND a day-of-month parameter is not implemented.
+   at Quartz.CronExpression.BuildExpression(String expression)
+   at Quartz.CronExpression..ctor(String cronExpression)
+   at Quartz.CronExpression.ValidateExpression(String cronExpression)
+   at Quartz.CronScheduleBuilder.CronSchedule(String cronExpression)
+   at Quartz.CronScheduleTriggerBuilderExtensions.WithCronSchedule(TriggerBuilder triggerBuilder, String cronExpression, Action`1 action)
+   at NotificationService.Worker.Workers.ScheduleRegistrationWorker.RegisterScheduledJobsAsync(CancellationToken ct) in C:\Users\USER\Downloads\NotificationService\src\NotificationService.Worker\Workers\ScheduleRegistrationWorker.cs:line 89
+2026-03-09 10:00:57.672 +01:00 [WRN] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:00:57.677 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:00:57.683 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:00:57.687 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:00:57.691 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:00:57.692 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:01:00.005 +01:00 [DBG] [21] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:01:00.0055028+00:00"
+2026-03-09 10:02:00.001 +01:00 [DBG] [21] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:02:00.0004503+00:00"
+2026-03-09 10:02:02.703 +01:00 [WRN] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:02:02.713 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:02:02.725 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:02:02.737 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:02:02.752 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:02:02.770 +01:00 [INF] [21] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:03:00.012 +01:00 [DBG] [21] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:03:00.0114424+00:00"
+2026-03-09 10:03:07.811 +01:00 [WRN] [10] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:03:07.821 +01:00 [INF] [10] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:03:07.831 +01:00 [INF] [10] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:03:07.838 +01:00 [INF] [10] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:03:07.843 +01:00 [INF] [10] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:03:07.848 +01:00 [INF] [10] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:04:00.003 +01:00 [DBG] [10] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:04:00.0024554+00:00"
+2026-03-09 10:04:12.876 +01:00 [WRN] [10] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:04:12.884 +01:00 [INF] [10] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:04:12.894 +01:00 [INF] [10] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:04:12.904 +01:00 [INF] [10] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:04:12.917 +01:00 [INF] [10] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:04:12.934 +01:00 [INF] [10] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:05:00.013 +01:00 [DBG] [26] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:05:00.0135101+00:00"
+2026-03-09 10:05:17.969 +01:00 [WRN] [27] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:05:17.971 +01:00 [INF] [27] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:05:17.972 +01:00 [INF] [27] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:05:17.974 +01:00 [INF] [27] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:05:17.976 +01:00 [INF] [27] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:05:17.979 +01:00 [INF] [27] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:05:26.343 +01:00 [INF] [27] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Registering 2 scheduled notification rules
+2026-03-09 10:05:26.346 +01:00 [ERR] [27] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Invalid cron expression '0 0 18 * * 1' for rule 'Weekly Maintenance Reminder' — skipping
+System.FormatException: Support for specifying both a day-of-week AND a day-of-month parameter is not implemented.
+   at Quartz.CronExpression.BuildExpression(String expression)
+   at Quartz.CronExpression..ctor(String cronExpression)
+   at Quartz.CronExpression.ValidateExpression(String cronExpression)
+   at Quartz.CronScheduleBuilder.CronSchedule(String cronExpression)
+   at Quartz.CronScheduleTriggerBuilderExtensions.WithCronSchedule(TriggerBuilder triggerBuilder, String cronExpression, Action`1 action)
+   at NotificationService.Worker.Workers.ScheduleRegistrationWorker.RegisterScheduledJobsAsync(CancellationToken ct) in C:\Users\USER\Downloads\NotificationService\src\NotificationService.Worker\Workers\ScheduleRegistrationWorker.cs:line 89
+2026-03-09 10:06:16.856 +01:00 [INF] [1] NotificationService.Infrastructure.Data.DatabaseSeeder | Seeding database...
+2026-03-09 10:06:17.700 +01:00 [INF] [1] NotificationService.Infrastructure.Data.DatabaseSeeder | Database already seeded. Skipping.
+2026-03-09 10:06:17.704 +01:00 [INF] [1]  | All workers registered. Host running.
+2026-03-09 10:06:17.777 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | ScheduleRegistrationWorker started
+2026-03-09 10:06:17.913 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Registering 2 scheduled notification rules
+2026-03-09 10:06:17.921 +01:00 [ERR] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Invalid cron expression '0 0 18 * * 1' for rule 'Weekly Maintenance Reminder' — skipping
+System.FormatException: Support for specifying both a day-of-week AND a day-of-month parameter is not implemented.
+   at Quartz.CronExpression.BuildExpression(String expression)
+   at Quartz.CronExpression..ctor(String cronExpression)
+   at Quartz.CronExpression.ValidateExpression(String cronExpression)
+   at Quartz.CronScheduleBuilder.CronSchedule(String cronExpression)
+   at Quartz.CronScheduleTriggerBuilderExtensions.WithCronSchedule(TriggerBuilder triggerBuilder, String cronExpression, Action`1 action)
+   at NotificationService.Worker.Workers.ScheduleRegistrationWorker.RegisterScheduledJobsAsync(CancellationToken ct) in C:\Users\USER\Downloads\NotificationService\src\NotificationService.Worker\Workers\ScheduleRegistrationWorker.cs:line 89
+2026-03-09 10:06:17.934 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Scheduled rule 'Daily Health Report' ["eb536a2a-0cc2-4225-be2a-7a81b141e347"] cron='0 0 8 * * ?' tz=UTC
+2026-03-09 10:06:17.939 +01:00 [INF] [1] NotificationService.Worker.Workers.EventListenerWorker | EventListenerWorker started. Poll interval: 10s
+2026-03-09 10:06:17.942 +01:00 [INF] [1] NotificationService.Worker.Workers.HealthMonitorWorker | HealthMonitorWorker started. Interval: "00:01:00"
+2026-03-09 10:07:00.096 +01:00 [DBG] [8] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:07:00.0161208+00:00"
+2026-03-09 10:07:22.986 +01:00 [WRN] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:07:22.991 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:07:22.994 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:07:22.996 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:07:23.011 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:07:23.016 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:08:00.009 +01:00 [DBG] [8] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:08:00.0048354+00:00"
+2026-03-09 10:08:28.054 +01:00 [WRN] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:08:28.065 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:08:28.073 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:08:28.077 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:08:28.080 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:08:28.083 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:09:00.011 +01:00 [DBG] [8] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:09:00.0101409+00:00"
+2026-03-09 10:09:33.090 +01:00 [WRN] [16] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:09:33.092 +01:00 [INF] [16] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:09:33.094 +01:00 [INF] [16] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:09:33.096 +01:00 [INF] [16] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:09:33.098 +01:00 [INF] [16] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:09:33.100 +01:00 [INF] [16] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:10:00.004 +01:00 [DBG] [20] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:10:00.0033917+00:00"
+2026-03-09 10:10:38.114 +01:00 [WRN] [20] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:10:38.122 +01:00 [INF] [20] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:10:38.124 +01:00 [INF] [20] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:10:38.127 +01:00 [INF] [20] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:10:38.130 +01:00 [INF] [20] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:10:38.133 +01:00 [INF] [20] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:11:00.007 +01:00 [DBG] [20] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:11:00.0067745+00:00"
+2026-03-09 10:11:17.941 +01:00 [INF] [20] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Registering 2 scheduled notification rules
+2026-03-09 10:11:17.946 +01:00 [ERR] [20] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Invalid cron expression '0 0 18 * * 1' for rule 'Weekly Maintenance Reminder' — skipping
+System.FormatException: Support for specifying both a day-of-week AND a day-of-month parameter is not implemented.
+   at Quartz.CronExpression.BuildExpression(String expression)
+   at Quartz.CronExpression..ctor(String cronExpression)
+   at Quartz.CronExpression.ValidateExpression(String cronExpression)
+   at Quartz.CronScheduleBuilder.CronSchedule(String cronExpression)
+   at Quartz.CronScheduleTriggerBuilderExtensions.WithCronSchedule(TriggerBuilder triggerBuilder, String cronExpression, Action`1 action)
+   at NotificationService.Worker.Workers.ScheduleRegistrationWorker.RegisterScheduledJobsAsync(CancellationToken ct) in C:\Users\USER\Downloads\NotificationService\src\NotificationService.Worker\Workers\ScheduleRegistrationWorker.cs:line 89
+2026-03-09 10:11:43.154 +01:00 [WRN] [20] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:11:43.159 +01:00 [INF] [20] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:11:43.165 +01:00 [INF] [20] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:11:43.170 +01:00 [INF] [20] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:11:43.176 +01:00 [INF] [20] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:11:43.180 +01:00 [INF] [20] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:12:00.013 +01:00 [DBG] [23] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:12:00.0124243+00:00"
+2026-03-09 10:12:48.207 +01:00 [WRN] [23] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:12:48.214 +01:00 [INF] [23] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:12:48.216 +01:00 [INF] [23] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:12:48.218 +01:00 [INF] [23] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:12:48.220 +01:00 [INF] [23] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:12:48.223 +01:00 [INF] [23] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:13:00.014 +01:00 [DBG] [17] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:13:00.0128960+00:00"
+2026-03-09 10:13:53.229 +01:00 [WRN] [23] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:13:53.233 +01:00 [INF] [23] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:13:53.236 +01:00 [INF] [23] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:13:53.237 +01:00 [INF] [23] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:13:53.240 +01:00 [INF] [23] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:13:53.244 +01:00 [INF] [23] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:14:00.004 +01:00 [DBG] [14] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:14:00.0044124+00:00"
+2026-03-09 10:14:58.258 +01:00 [WRN] [14] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:14:58.262 +01:00 [INF] [14] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:14:58.266 +01:00 [INF] [14] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:14:58.271 +01:00 [INF] [14] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:14:58.276 +01:00 [INF] [14] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:14:58.281 +01:00 [INF] [14] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:15:00.009 +01:00 [DBG] [10] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:15:00.0091684+00:00"
+2026-03-09 10:15:00.010 +01:00 [DBG] [14] NotificationService.Infrastructure.Jobs.ExpiryCleanupJob | ExpiryCleanupJob executing
+2026-03-09 10:16:00.004 +01:00 [DBG] [10] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:16:00.0025978+00:00"
+2026-03-09 10:16:03.300 +01:00 [WRN] [19] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:16:03.302 +01:00 [INF] [19] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:16:03.304 +01:00 [INF] [19] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:16:03.306 +01:00 [INF] [19] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:16:03.309 +01:00 [INF] [19] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:16:03.313 +01:00 [INF] [19] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:16:17.969 +01:00 [INF] [26] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Registering 2 scheduled notification rules
+2026-03-09 10:16:17.980 +01:00 [ERR] [26] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Invalid cron expression '0 0 18 * * 1' for rule 'Weekly Maintenance Reminder' — skipping
+System.FormatException: Support for specifying both a day-of-week AND a day-of-month parameter is not implemented.
+   at Quartz.CronExpression.BuildExpression(String expression)
+   at Quartz.CronExpression..ctor(String cronExpression)
+   at Quartz.CronExpression.ValidateExpression(String cronExpression)
+   at Quartz.CronScheduleBuilder.CronSchedule(String cronExpression)
+   at Quartz.CronScheduleTriggerBuilderExtensions.WithCronSchedule(TriggerBuilder triggerBuilder, String cronExpression, Action`1 action)
+   at NotificationService.Worker.Workers.ScheduleRegistrationWorker.RegisterScheduledJobsAsync(CancellationToken ct) in C:\Users\USER\Downloads\NotificationService\src\NotificationService.Worker\Workers\ScheduleRegistrationWorker.cs:line 89
+2026-03-09 10:17:00.006 +01:00 [DBG] [26] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:17:00.0049735+00:00"
+2026-03-09 10:17:08.326 +01:00 [WRN] [26] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:17:08.329 +01:00 [INF] [26] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:17:08.332 +01:00 [INF] [26] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:17:08.336 +01:00 [INF] [26] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:17:08.340 +01:00 [INF] [26] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:17:08.346 +01:00 [INF] [26] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:18:02.405 +01:00 [INF] [1] NotificationService.Infrastructure.Data.DatabaseSeeder | Seeding database...
+2026-03-09 10:18:02.972 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+PRAGMA journal_mode = 'wal';
+2026-03-09 10:18:03.130 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "RecipientGroups" (
+    "Id" TEXT NOT NULL CONSTRAINT "PK_RecipientGroups" PRIMARY KEY,
+    "Name" TEXT NOT NULL,
+    "Description" TEXT NOT NULL,
+    "Channel" INTEGER NOT NULL,
+    "IsActive" INTEGER NOT NULL,
+    "CreatedAt" TEXT NOT NULL,
+    "UpdatedAt" TEXT NULL,
+    "IsDeleted" INTEGER NOT NULL
+);
+2026-03-09 10:18:03.136 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Templates" (
+    "Id" TEXT NOT NULL CONSTRAINT "PK_Templates" PRIMARY KEY,
+    "Name" TEXT NOT NULL,
+    "Description" TEXT NOT NULL,
+    "Channel" INTEGER NOT NULL,
+    "Type" INTEGER NOT NULL,
+    "Subject" TEXT NOT NULL,
+    "Body" TEXT NOT NULL,
+    "LayoutName" TEXT NULL,
+    "IsActive" INTEGER NOT NULL,
+    "Version" INTEGER NOT NULL,
+    "Tags" TEXT NULL,
+    "CreatedAt" TEXT NOT NULL,
+    "UpdatedAt" TEXT NULL,
+    "IsDeleted" INTEGER NOT NULL
+);
+2026-03-09 10:18:03.139 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "ThrottleCounters" (
+    "Id" TEXT NOT NULL CONSTRAINT "PK_ThrottleCounters" PRIMARY KEY,
+    "RuleId" TEXT NOT NULL,
+    "BucketKey" TEXT NOT NULL,
+    "Count" INTEGER NOT NULL,
+    "WindowStart" TEXT NOT NULL,
+    "WindowEnd" TEXT NOT NULL,
+    "CreatedAt" TEXT NOT NULL,
+    "UpdatedAt" TEXT NULL,
+    "IsDeleted" INTEGER NOT NULL
+);
+2026-03-09 10:18:03.142 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Recipients" (
+    "Id" TEXT NOT NULL CONSTRAINT "PK_Recipients" PRIMARY KEY,
+    "GroupId" TEXT NOT NULL,
+    "Name" TEXT NOT NULL,
+    "Address" TEXT NOT NULL,
+    "Channel" INTEGER NOT NULL,
+    "IsActive" INTEGER NOT NULL,
+    "TimeZone" TEXT NULL,
+    "Preferences" TEXT NULL,
+    "CreatedAt" TEXT NOT NULL,
+    "UpdatedAt" TEXT NULL,
+    "IsDeleted" INTEGER NOT NULL,
+    CONSTRAINT "FK_Recipients_RecipientGroups_GroupId" FOREIGN KEY ("GroupId") REFERENCES "RecipientGroups" ("Id") ON DELETE CASCADE
+);
+2026-03-09 10:18:03.145 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Rules" (
+    "Id" TEXT NOT NULL CONSTRAINT "PK_Rules" PRIMARY KEY,
+    "Name" TEXT NOT NULL,
+    "Description" TEXT NOT NULL,
+    "IsEnabled" INTEGER NOT NULL,
+    "TriggerType" INTEGER NOT NULL,
+    "CronExpression" TEXT NULL,
+    "ScheduledAt" TEXT NULL,
+    "EventName" TEXT NULL,
+    "EventType" INTEGER NOT NULL,
+    "Channel" INTEGER NOT NULL,
+    "Priority" INTEGER NOT NULL,
+    "DeliveryWindow" INTEGER NOT NULL,
+    "DeliveryWindowStart" TEXT NULL,
+    "DeliveryWindowEnd" TEXT NULL,
+    "TimeZone" TEXT NULL,
+    "RetryPolicy" INTEGER NOT NULL,
+    "MaxRetries" INTEGER NOT NULL,
+    "RetryDelay" TEXT NOT NULL,
+    "Recipients" TEXT NOT NULL,
+    "RecipientGroupId" TEXT NULL,
+    "ThrottleMaxPerHour" INTEGER NULL,
+    "ThrottleMaxPerDay" INTEGER NULL,
+    "ExpiresAt" TEXT NULL,
+    "LastFiredAt" TEXT NULL,
+    "TotalFired" INTEGER NOT NULL,
+    "TemplateId" TEXT NOT NULL,
+    "DefaultContext" TEXT NULL,
+    "CreatedAt" TEXT NOT NULL,
+    "UpdatedAt" TEXT NULL,
+    "IsDeleted" INTEGER NOT NULL,
+    CONSTRAINT "FK_Rules_Templates_TemplateId" FOREIGN KEY ("TemplateId") REFERENCES "Templates" ("Id") ON DELETE RESTRICT
+);
+2026-03-09 10:18:03.148 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Records" (
+    "Id" TEXT NOT NULL CONSTRAINT "PK_Records" PRIMARY KEY,
+    "RuleId" TEXT NULL,
+    "Channel" INTEGER NOT NULL,
+    "Priority" INTEGER NOT NULL,
+    "Status" INTEGER NOT NULL,
+    "Subject" TEXT NOT NULL,
+    "Body" TEXT NOT NULL,
+    "Recipient" TEXT NOT NULL,
+    "ExternalMessageId" TEXT NULL,
+    "CorrelationId" TEXT NULL,
+    "TriggerEventId" TEXT NULL,
+    "ErrorMessage" TEXT NULL,
+    "AttemptCount" INTEGER NOT NULL,
+    "SentAt" TEXT NULL,
+    "DeliveredAt" TEXT NULL,
+    "NextRetryAt" TEXT NULL,
+    "ExpiresAt" TEXT NULL,
+    "Metadata" TEXT NULL,
+    "CreatedAt" TEXT NOT NULL,
+    "UpdatedAt" TEXT NULL,
+    "IsDeleted" INTEGER NOT NULL,
+    CONSTRAINT "FK_Records_Rules_RuleId" FOREIGN KEY ("RuleId") REFERENCES "Rules" ("Id") ON DELETE SET NULL
+);
+2026-03-09 10:18:03.151 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "DeliveryAttempts" (
+    "Id" TEXT NOT NULL CONSTRAINT "PK_DeliveryAttempts" PRIMARY KEY,
+    "NotificationRecordId" TEXT NOT NULL,
+    "AttemptNumber" INTEGER NOT NULL,
+    "Success" INTEGER NOT NULL,
+    "ProviderResponse" TEXT NULL,
+    "ErrorCode" TEXT NULL,
+    "ErrorMessage" TEXT NULL,
+    "HttpStatusCode" INTEGER NULL,
+    "Duration" TEXT NOT NULL,
+    "ChannelProvider" TEXT NOT NULL,
+    "CreatedAt" TEXT NOT NULL,
+    "UpdatedAt" TEXT NULL,
+    "IsDeleted" INTEGER NOT NULL,
+    CONSTRAINT "FK_DeliveryAttempts_Records_NotificationRecordId" FOREIGN KEY ("NotificationRecordId") REFERENCES "Records" ("Id") ON DELETE CASCADE
+);
+2026-03-09 10:18:03.153 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_DeliveryAttempts_NotificationRecordId" ON "DeliveryAttempts" ("NotificationRecordId");
+2026-03-09 10:18:03.157 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX "IX_RecipientGroups_Name" ON "RecipientGroups" ("Name");
+2026-03-09 10:18:03.160 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Recipients_Channel" ON "Recipients" ("Channel");
+2026-03-09 10:18:03.164 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Recipients_GroupId" ON "Recipients" ("GroupId");
+2026-03-09 10:18:03.166 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Records_Channel" ON "Records" ("Channel");
+2026-03-09 10:18:03.169 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Records_CorrelationId" ON "Records" ("CorrelationId");
+2026-03-09 10:18:03.171 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Records_CreatedAt" ON "Records" ("CreatedAt");
+2026-03-09 10:18:03.174 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Records_NextRetryAt" ON "Records" ("NextRetryAt");
+2026-03-09 10:18:03.176 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Records_RuleId" ON "Records" ("RuleId");
+2026-03-09 10:18:03.178 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Records_Status" ON "Records" ("Status");
+2026-03-09 10:18:03.181 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Rules_Channel" ON "Rules" ("Channel");
+2026-03-09 10:18:03.183 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Rules_EventName" ON "Rules" ("EventName");
+2026-03-09 10:18:03.185 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Rules_IsEnabled" ON "Rules" ("IsEnabled");
+2026-03-09 10:18:03.188 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Rules_TemplateId" ON "Rules" ("TemplateId");
+2026-03-09 10:18:03.190 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Rules_TriggerType" ON "Rules" ("TriggerType");
+2026-03-09 10:18:03.193 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Templates_Channel" ON "Templates" ("Channel");
+2026-03-09 10:18:03.195 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Templates_IsActive" ON "Templates" ("IsActive");
+2026-03-09 10:18:03.197 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX "IX_Templates_Name" ON "Templates" ("Name");
+2026-03-09 10:18:03.200 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX "IX_ThrottleCounters_RuleId_BucketKey" ON "ThrottleCounters" ("RuleId", "BucketKey");
+2026-03-09 10:18:03.393 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Templates" AS "t"
+    WHERE NOT ("t"."IsDeleted"))
+2026-03-09 10:18:03.546 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (6ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 1241), @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime), @p4='?' (Size = 35), @p5='?' (DbType = Boolean), @p6='?' (DbType = Boolean), @p7='?', @p8='?' (Size = 18), @p9='?' (Size = 62), @p10='?', @p11='?' (DbType = Int32), @p12='?' (DbType = DateTime), @p13='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Templates" ("Id", "Body", "Channel", "CreatedAt", "Description", "IsActive", "IsDeleted", "LayoutName", "Name", "Subject", "Tags", "Type", "UpdatedAt", "Version")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13);
+2026-03-09 10:18:03.551 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 119), @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime), @p4='?' (Size = 28), @p5='?' (DbType = Boolean), @p6='?' (DbType = Boolean), @p7='?', @p8='?' (Size = 16), @p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?' (DbType = DateTime), @p13='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Templates" ("Id", "Body", "Channel", "CreatedAt", "Description", "IsActive", "IsDeleted", "LayoutName", "Name", "Subject", "Tags", "Type", "UpdatedAt", "Version")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13);
+2026-03-09 10:18:03.555 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 226), @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime), @p4='?' (Size = 38), @p5='?' (DbType = Boolean), @p6='?' (DbType = Boolean), @p7='?', @p8='?' (Size = 21), @p9='?' (Size = 16), @p10='?', @p11='?' (DbType = Int32), @p12='?' (DbType = DateTime), @p13='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Templates" ("Id", "Body", "Channel", "CreatedAt", "Description", "IsActive", "IsDeleted", "LayoutName", "Name", "Subject", "Tags", "Type", "UpdatedAt", "Version")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13);
+2026-03-09 10:18:03.559 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 895), @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime), @p4='?' (Size = 31), @p5='?' (DbType = Boolean), @p6='?' (DbType = Boolean), @p7='?', @p8='?' (Size = 24), @p9='?' (Size = 69), @p10='?', @p11='?' (DbType = Int32), @p12='?' (DbType = DateTime), @p13='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Templates" ("Id", "Body", "Channel", "CreatedAt", "Description", "IsActive", "IsDeleted", "LayoutName", "Name", "Subject", "Tags", "Type", "UpdatedAt", "Version")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13);
+2026-03-09 10:18:03.561 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 350), @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime), @p4='?' (Size = 27), @p5='?' (DbType = Boolean), @p6='?' (DbType = Boolean), @p7='?', @p8='?' (Size = 11), @p9='?' (Size = 16), @p10='?', @p11='?' (DbType = Int32), @p12='?' (DbType = DateTime), @p13='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Templates" ("Id", "Body", "Channel", "CreatedAt", "Description", "IsActive", "IsDeleted", "LayoutName", "Name", "Subject", "Tags", "Type", "UpdatedAt", "Version")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13);
+2026-03-09 10:18:03.564 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 568), @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime), @p4='?' (Size = 32), @p5='?' (DbType = Boolean), @p6='?' (DbType = Boolean), @p7='?', @p8='?' (Size = 18), @p9='?' (Size = 51), @p10='?', @p11='?' (DbType = Int32), @p12='?' (DbType = DateTime), @p13='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Templates" ("Id", "Body", "Channel", "CreatedAt", "Description", "IsActive", "IsDeleted", "LayoutName", "Name", "Subject", "Tags", "Type", "UpdatedAt", "Version")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13);
+2026-03-09 10:18:03.658 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (DbType = DateTime), @p3='?' (Size = 15), @p4='?' (DbType = Boolean), @p5='?' (DbType = Boolean), @p6='?' (Size = 8), @p7='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RecipientGroups" ("Id", "Channel", "CreatedAt", "Description", "IsActive", "IsDeleted", "Name", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+2026-03-09 10:18:03.661 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (DbType = DateTime), @p3='?' (Size = 21), @p4='?' (DbType = Boolean), @p5='?' (DbType = Boolean), @p6='?' (Size = 11), @p7='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RecipientGroups" ("Id", "Channel", "CreatedAt", "Description", "IsActive", "IsDeleted", "Name", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+2026-03-09 10:18:03.664 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 17), @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime), @p4='?' (DbType = Guid), @p5='?' (DbType = Boolean), @p6='?' (DbType = Boolean), @p7='?' (Size = 11), @p8='?', @p9='?' (Size = 13), @p10='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Recipients" ("Id", "Address", "Channel", "CreatedAt", "GroupId", "IsActive", "IsDeleted", "Name", "Preferences", "TimeZone", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+2026-03-09 10:18:03.667 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 12), @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime), @p4='?' (DbType = Guid), @p5='?' (DbType = Boolean), @p6='?' (DbType = Boolean), @p7='?' (Size = 15), @p8='?', @p9='?', @p10='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Recipients" ("Id", "Address", "Channel", "CreatedAt", "GroupId", "IsActive", "IsDeleted", "Name", "Preferences", "TimeZone", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+2026-03-09 10:18:03.669 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 17), @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime), @p4='?' (DbType = Guid), @p5='?' (DbType = Boolean), @p6='?' (DbType = Boolean), @p7='?' (Size = 10), @p8='?', @p9='?' (Size = 16), @p10='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Recipients" ("Id", "Address", "Channel", "CreatedAt", "GroupId", "IsActive", "IsDeleted", "Name", "Preferences", "TimeZone", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+2026-03-09 10:18:03.674 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 12), @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime), @p4='?' (DbType = Guid), @p5='?' (DbType = Boolean), @p6='?' (DbType = Boolean), @p7='?' (Size = 16), @p8='?', @p9='?', @p10='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Recipients" ("Id", "Address", "Channel", "CreatedAt", "GroupId", "IsActive", "IsDeleted", "Name", "Preferences", "TimeZone", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+2026-03-09 10:18:03.677 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 15), @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime), @p4='?' (DbType = Guid), @p5='?' (DbType = Boolean), @p6='?' (DbType = Boolean), @p7='?' (Size = 9), @p8='?', @p9='?' (Size = 19), @p10='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Recipients" ("Id", "Address", "Channel", "CreatedAt", "GroupId", "IsActive", "IsDeleted", "Name", "Preferences", "TimeZone", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+2026-03-09 10:18:03.798 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (DbType = DateTime), @p3='?', @p4='?' (Size = 64), @p5='?' (DbType = Int32), @p6='?' (DbType = Time), @p7='?' (DbType = Time), @p8='?' (Size = 49), @p9='?' (Size = 17), @p10='?' (DbType = Int32), @p11='?' (DbType = DateTime), @p12='?' (DbType = Boolean), @p13='?' (DbType = Boolean), @p14='?' (DbType = DateTime), @p15='?' (DbType = Int32), @p16='?' (Size = 21), @p17='?' (DbType = Int32), @p18='?', @p19='?' (Size = 57), @p20='?' (DbType = Time), @p21='?' (DbType = Int32), @p22='?' (DbType = DateTime), @p23='?' (DbType = Guid), @p24='?' (DbType = Int32), @p25='?' (DbType = Int32), @p26='?' (Size = 3), @p27='?' (DbType = Int32), @p28='?' (DbType = Int32), @p29='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Rules" ("Id", "Channel", "CreatedAt", "CronExpression", "DefaultContext", "DeliveryWindow", "DeliveryWindowEnd", "DeliveryWindowStart", "Description", "EventName", "EventType", "ExpiresAt", "IsDeleted", "IsEnabled", "LastFiredAt", "MaxRetries", "Name", "Priority", "RecipientGroupId", "Recipients", "RetryDelay", "RetryPolicy", "ScheduledAt", "TemplateId", "ThrottleMaxPerDay", "ThrottleMaxPerHour", "TimeZone", "TotalFired", "TriggerType", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19, @p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29);
+2026-03-09 10:18:03.801 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (DbType = DateTime), @p3='?' (Size = 11), @p4='?' (Size = 37), @p5='?' (DbType = Int32), @p6='?' (DbType = Time), @p7='?' (DbType = Time), @p8='?' (Size = 60), @p9='?', @p10='?' (DbType = Int32), @p11='?' (DbType = DateTime), @p12='?' (DbType = Boolean), @p13='?' (DbType = Boolean), @p14='?' (DbType = DateTime), @p15='?' (DbType = Int32), @p16='?' (Size = 19), @p17='?' (DbType = Int32), @p18='?' (Size = 36), @p19='?' (Size = 19), @p20='?' (DbType = Time), @p21='?' (DbType = Int32), @p22='?' (DbType = DateTime), @p23='?' (DbType = Guid), @p24='?' (DbType = Int32), @p25='?' (DbType = Int32), @p26='?' (Size = 3), @p27='?' (DbType = Int32), @p28='?' (DbType = Int32), @p29='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Rules" ("Id", "Channel", "CreatedAt", "CronExpression", "DefaultContext", "DeliveryWindow", "DeliveryWindowEnd", "DeliveryWindowStart", "Description", "EventName", "EventType", "ExpiresAt", "IsDeleted", "IsEnabled", "LastFiredAt", "MaxRetries", "Name", "Priority", "RecipientGroupId", "Recipients", "RetryDelay", "RetryPolicy", "ScheduledAt", "TemplateId", "ThrottleMaxPerDay", "ThrottleMaxPerHour", "TimeZone", "TotalFired", "TriggerType", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19, @p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29);
+2026-03-09 10:18:03.804 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (DbType = DateTime), @p3='?', @p4='?' (Size = 64), @p5='?' (DbType = Int32), @p6='?' (DbType = Time), @p7='?' (DbType = Time), @p8='?' (Size = 49), @p9='?' (Size = 11), @p10='?' (DbType = Int32), @p11='?' (DbType = DateTime), @p12='?' (DbType = Boolean), @p13='?' (DbType = Boolean), @p14='?' (DbType = DateTime), @p15='?' (DbType = Int32), @p16='?' (Size = 27), @p17='?' (DbType = Int32), @p18='?', @p19='?' (Size = 21), @p20='?' (DbType = Time), @p21='?' (DbType = Int32), @p22='?' (DbType = DateTime), @p23='?' (DbType = Guid), @p24='?' (DbType = Int32), @p25='?' (DbType = Int32), @p26='?' (Size = 3), @p27='?' (DbType = Int32), @p28='?' (DbType = Int32), @p29='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Rules" ("Id", "Channel", "CreatedAt", "CronExpression", "DefaultContext", "DeliveryWindow", "DeliveryWindowEnd", "DeliveryWindowStart", "Description", "EventName", "EventType", "ExpiresAt", "IsDeleted", "IsEnabled", "LastFiredAt", "MaxRetries", "Name", "Priority", "RecipientGroupId", "Recipients", "RetryDelay", "RetryPolicy", "ScheduledAt", "TemplateId", "ThrottleMaxPerDay", "ThrottleMaxPerHour", "TimeZone", "TotalFired", "TriggerType", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19, @p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29);
+2026-03-09 10:18:03.807 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (DbType = DateTime), @p3='?', @p4='?' (Size = 64), @p5='?' (DbType = Int32), @p6='?' (DbType = Time), @p7='?' (DbType = Time), @p8='?' (Size = 62), @p9='?' (Size = 11), @p10='?' (DbType = Int32), @p11='?' (DbType = DateTime), @p12='?' (DbType = Boolean), @p13='?' (DbType = Boolean), @p14='?' (DbType = DateTime), @p15='?' (DbType = Int32), @p16='?' (Size = 29), @p17='?' (DbType = Int32), @p18='?', @p19='?' (Size = 37), @p20='?' (DbType = Time), @p21='?' (DbType = Int32), @p22='?' (DbType = DateTime), @p23='?' (DbType = Guid), @p24='?' (DbType = Int32), @p25='?' (DbType = Int32), @p26='?' (Size = 3), @p27='?' (DbType = Int32), @p28='?' (DbType = Int32), @p29='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Rules" ("Id", "Channel", "CreatedAt", "CronExpression", "DefaultContext", "DeliveryWindow", "DeliveryWindowEnd", "DeliveryWindowStart", "Description", "EventName", "EventType", "ExpiresAt", "IsDeleted", "IsEnabled", "LastFiredAt", "MaxRetries", "Name", "Priority", "RecipientGroupId", "Recipients", "RetryDelay", "RetryPolicy", "ScheduledAt", "TemplateId", "ThrottleMaxPerDay", "ThrottleMaxPerHour", "TimeZone", "TotalFired", "TriggerType", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19, @p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29);
+2026-03-09 10:18:03.810 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (DbType = DateTime), @p3='?', @p4='?' (Size = 61), @p5='?' (DbType = Int32), @p6='?' (DbType = Time), @p7='?' (DbType = Time), @p8='?' (Size = 41), @p9='?' (Size = 13), @p10='?' (DbType = Int32), @p11='?' (DbType = DateTime), @p12='?' (DbType = Boolean), @p13='?' (DbType = Boolean), @p14='?' (DbType = DateTime), @p15='?' (DbType = Int32), @p16='?' (Size = 20), @p17='?' (DbType = Int32), @p18='?', @p19='?' (Size = 42), @p20='?' (DbType = Time), @p21='?' (DbType = Int32), @p22='?' (DbType = DateTime), @p23='?' (DbType = Guid), @p24='?' (DbType = Int32), @p25='?' (DbType = Int32), @p26='?' (Size = 3), @p27='?' (DbType = Int32), @p28='?' (DbType = Int32), @p29='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Rules" ("Id", "Channel", "CreatedAt", "CronExpression", "DefaultContext", "DeliveryWindow", "DeliveryWindowEnd", "DeliveryWindowStart", "Description", "EventName", "EventType", "ExpiresAt", "IsDeleted", "IsEnabled", "LastFiredAt", "MaxRetries", "Name", "Priority", "RecipientGroupId", "Recipients", "RetryDelay", "RetryPolicy", "ScheduledAt", "TemplateId", "ThrottleMaxPerDay", "ThrottleMaxPerHour", "TimeZone", "TotalFired", "TriggerType", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19, @p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29);
+2026-03-09 10:18:03.813 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (DbType = DateTime), @p3='?' (Size = 12), @p4='?' (Size = 222), @p5='?' (DbType = Int32), @p6='?' (DbType = Time), @p7='?' (DbType = Time), @p8='?' (Size = 56), @p9='?', @p10='?' (DbType = Int32), @p11='?' (DbType = DateTime), @p12='?' (DbType = Boolean), @p13='?' (DbType = Boolean), @p14='?' (DbType = DateTime), @p15='?' (DbType = Int32), @p16='?' (Size = 27), @p17='?' (DbType = Int32), @p18='?', @p19='?' (Size = 25), @p20='?' (DbType = Time), @p21='?' (DbType = Int32), @p22='?' (DbType = DateTime), @p23='?' (DbType = Guid), @p24='?' (DbType = Int32), @p25='?' (DbType = Int32), @p26='?' (Size = 3), @p27='?' (DbType = Int32), @p28='?' (DbType = Int32), @p29='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Rules" ("Id", "Channel", "CreatedAt", "CronExpression", "DefaultContext", "DeliveryWindow", "DeliveryWindowEnd", "DeliveryWindowStart", "Description", "EventName", "EventType", "ExpiresAt", "IsDeleted", "IsEnabled", "LastFiredAt", "MaxRetries", "Name", "Priority", "RecipientGroupId", "Recipients", "RetryDelay", "RetryPolicy", "ScheduledAt", "TemplateId", "ThrottleMaxPerDay", "ThrottleMaxPerHour", "TimeZone", "TotalFired", "TriggerType", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19, @p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29);
+2026-03-09 10:18:03.815 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (DbType = DateTime), @p3='?', @p4='?' (Size = 64), @p5='?' (DbType = Int32), @p6='?' (DbType = Time), @p7='?' (DbType = Time), @p8='?' (Size = 48), @p9='?' (Size = 11), @p10='?' (DbType = Int32), @p11='?' (DbType = DateTime), @p12='?' (DbType = Boolean), @p13='?' (DbType = Boolean), @p14='?' (DbType = DateTime), @p15='?' (DbType = Int32), @p16='?' (Size = 23), @p17='?' (DbType = Int32), @p18='?', @p19='?' (Size = 40), @p20='?' (DbType = Time), @p21='?' (DbType = Int32), @p22='?' (DbType = DateTime), @p23='?' (DbType = Guid), @p24='?' (DbType = Int32), @p25='?' (DbType = Int32), @p26='?' (Size = 3), @p27='?' (DbType = Int32), @p28='?' (DbType = Int32), @p29='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Rules" ("Id", "Channel", "CreatedAt", "CronExpression", "DefaultContext", "DeliveryWindow", "DeliveryWindowEnd", "DeliveryWindowStart", "Description", "EventName", "EventType", "ExpiresAt", "IsDeleted", "IsEnabled", "LastFiredAt", "MaxRetries", "Name", "Priority", "RecipientGroupId", "Recipients", "RetryDelay", "RetryPolicy", "ScheduledAt", "TemplateId", "ThrottleMaxPerDay", "ThrottleMaxPerHour", "TimeZone", "TotalFired", "TriggerType", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19, @p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29);
+2026-03-09 10:18:03.824 +01:00 [INF] [1] NotificationService.Infrastructure.Data.DatabaseSeeder | Seeded 6 templates, 7 rules, 2 recipient groups
+2026-03-09 10:18:03.829 +01:00 [INF] [1]  | All workers registered. Host running.
+2026-03-09 10:18:03.887 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | ScheduleRegistrationWorker started
+2026-03-09 10:18:03.997 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@__type_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."Channel", "r"."CreatedAt", "r"."CronExpression", "r"."DefaultContext", "r"."DeliveryWindow", "r"."DeliveryWindowEnd", "r"."DeliveryWindowStart", "r"."Description", "r"."EventName", "r"."EventType", "r"."ExpiresAt", "r"."IsDeleted", "r"."IsEnabled", "r"."LastFiredAt", "r"."MaxRetries", "r"."Name", "r"."Priority", "r"."RecipientGroupId", "r"."Recipients", "r"."RetryDelay", "r"."RetryPolicy", "r"."ScheduledAt", "r"."TemplateId", "r"."ThrottleMaxPerDay", "r"."ThrottleMaxPerHour", "r"."TimeZone", "r"."TotalFired", "r"."TriggerType", "r"."UpdatedAt", "t0"."Id", "t0"."Body", "t0"."Channel", "t0"."CreatedAt", "t0"."Description", "t0"."IsActive", "t0"."IsDeleted", "t0"."LayoutName", "t0"."Name", "t0"."Subject", "t0"."Tags", "t0"."Type", "t0"."UpdatedAt", "t0"."Version"
+FROM "Rules" AS "r"
+INNER JOIN (
+    SELECT "t"."Id", "t"."Body", "t"."Channel", "t"."CreatedAt", "t"."Description", "t"."IsActive", "t"."IsDeleted", "t"."LayoutName", "t"."Name", "t"."Subject", "t"."Tags", "t"."Type", "t"."UpdatedAt", "t"."Version"
+    FROM "Templates" AS "t"
+    WHERE NOT ("t"."IsDeleted")
+) AS "t0" ON "r"."TemplateId" = "t0"."Id"
+WHERE NOT ("r"."IsDeleted") AND "r"."IsEnabled" AND "r"."TriggerType" = @__type_0
+2026-03-09 10:18:04.007 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Registering 2 scheduled notification rules
+2026-03-09 10:18:04.013 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Scheduled rule 'Daily Health Report' ["5303496f-7247-4d51-bb72-27931c2329b5"] cron='0 0 8 * * ?' tz=UTC
+2026-03-09 10:18:04.016 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Scheduled rule 'Weekly Maintenance Reminder' ["d573f290-4adf-4db0-8187-2d2fe1afa0b9"] cron='0 0 18 ? * 1' tz=UTC
+2026-03-09 10:18:04.021 +01:00 [INF] [1] NotificationService.Worker.Workers.EventListenerWorker | EventListenerWorker started. Poll interval: 5s
+2026-03-09 10:18:04.025 +01:00 [INF] [1] NotificationService.Worker.Workers.HealthMonitorWorker | HealthMonitorWorker started. Interval: "00:01:00"
+2026-03-09 10:19:00.063 +01:00 [DBG] [5] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:19:00.0193876+00:00"
+2026-03-09 10:19:00.229 +01:00 [INF] [5] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."Status" = 5 AND "r"."NextRetryAt" <= rtrim(rtrim(strftime('%Y-%m-%d %H:%M:%f', 'now'), '0'), '.')
+ORDER BY "r"."Priority", "r"."NextRetryAt"
+2026-03-09 10:19:09.095 +01:00 [WRN] [5] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:19:09.113 +01:00 [INF] [5] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:19:09.125 +01:00 [INF] [5] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:19:09.131 +01:00 [INF] [5] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:19:09.144 +01:00 [INF] [5] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@__from_0='?' (DbType = DateTime), @__to_1='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."CreatedAt" >= @__from_0 AND "r"."CreatedAt" <= @__to_1
+2026-03-09 10:19:09.150 +01:00 [INF] [5] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:19:09.154 +01:00 [INF] [5] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:20:00.014 +01:00 [DBG] [5] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:20:00.0127251+00:00"
+2026-03-09 10:20:00.027 +01:00 [INF] [5] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."Status" = 5 AND "r"."NextRetryAt" <= rtrim(rtrim(strftime('%Y-%m-%d %H:%M:%f', 'now'), '0'), '.')
+ORDER BY "r"."Priority", "r"."NextRetryAt"
+2026-03-09 10:20:14.173 +01:00 [WRN] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:20:14.186 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:20:14.194 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:20:14.197 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:20:14.200 +01:00 [INF] [8] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@__from_0='?' (DbType = DateTime), @__to_1='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."CreatedAt" >= @__from_0 AND "r"."CreatedAt" <= @__to_1
+2026-03-09 10:20:14.203 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:20:14.205 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:21:00.007 +01:00 [DBG] [16] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:21:00.0056151+00:00"
+2026-03-09 10:21:00.053 +01:00 [INF] [16] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."Status" = 5 AND "r"."NextRetryAt" <= rtrim(rtrim(strftime('%Y-%m-%d %H:%M:%f', 'now'), '0'), '.')
+ORDER BY "r"."Priority", "r"."NextRetryAt"
+2026-03-09 10:21:19.239 +01:00 [WRN] [3] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:21:19.253 +01:00 [INF] [3] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:21:19.264 +01:00 [INF] [3] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:21:19.267 +01:00 [INF] [3] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:21:19.270 +01:00 [INF] [3] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@__from_0='?' (DbType = DateTime), @__to_1='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."CreatedAt" >= @__from_0 AND "r"."CreatedAt" <= @__to_1
+2026-03-09 10:21:19.274 +01:00 [INF] [3] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:21:19.277 +01:00 [INF] [3] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:22:00.012 +01:00 [DBG] [8] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:22:00.0115257+00:00"
+2026-03-09 10:22:00.030 +01:00 [INF] [8] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."Status" = 5 AND "r"."NextRetryAt" <= rtrim(rtrim(strftime('%Y-%m-%d %H:%M:%f', 'now'), '0'), '.')
+ORDER BY "r"."Priority", "r"."NextRetryAt"
+2026-03-09 10:22:24.283 +01:00 [WRN] [19] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:22:24.285 +01:00 [INF] [19] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:22:24.287 +01:00 [INF] [19] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:22:24.288 +01:00 [INF] [19] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:22:24.291 +01:00 [INF] [19] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@__from_0='?' (DbType = DateTime), @__to_1='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."CreatedAt" >= @__from_0 AND "r"."CreatedAt" <= @__to_1
+2026-03-09 10:22:24.293 +01:00 [INF] [19] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:22:24.296 +01:00 [INF] [19] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:23:00.001 +01:00 [DBG] [19] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:23:00.0011815+00:00"
+2026-03-09 10:23:00.003 +01:00 [INF] [19] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."Status" = 5 AND "r"."NextRetryAt" <= rtrim(rtrim(strftime('%Y-%m-%d %H:%M:%f', 'now'), '0'), '.')
+ORDER BY "r"."Priority", "r"."NextRetryAt"
+2026-03-09 10:23:04.026 +01:00 [INF] [18] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@__type_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."Channel", "r"."CreatedAt", "r"."CronExpression", "r"."DefaultContext", "r"."DeliveryWindow", "r"."DeliveryWindowEnd", "r"."DeliveryWindowStart", "r"."Description", "r"."EventName", "r"."EventType", "r"."ExpiresAt", "r"."IsDeleted", "r"."IsEnabled", "r"."LastFiredAt", "r"."MaxRetries", "r"."Name", "r"."Priority", "r"."RecipientGroupId", "r"."Recipients", "r"."RetryDelay", "r"."RetryPolicy", "r"."ScheduledAt", "r"."TemplateId", "r"."ThrottleMaxPerDay", "r"."ThrottleMaxPerHour", "r"."TimeZone", "r"."TotalFired", "r"."TriggerType", "r"."UpdatedAt", "t0"."Id", "t0"."Body", "t0"."Channel", "t0"."CreatedAt", "t0"."Description", "t0"."IsActive", "t0"."IsDeleted", "t0"."LayoutName", "t0"."Name", "t0"."Subject", "t0"."Tags", "t0"."Type", "t0"."UpdatedAt", "t0"."Version"
+FROM "Rules" AS "r"
+INNER JOIN (
+    SELECT "t"."Id", "t"."Body", "t"."Channel", "t"."CreatedAt", "t"."Description", "t"."IsActive", "t"."IsDeleted", "t"."LayoutName", "t"."Name", "t"."Subject", "t"."Tags", "t"."Type", "t"."UpdatedAt", "t"."Version"
+    FROM "Templates" AS "t"
+    WHERE NOT ("t"."IsDeleted")
+) AS "t0" ON "r"."TemplateId" = "t0"."Id"
+WHERE NOT ("r"."IsDeleted") AND "r"."IsEnabled" AND "r"."TriggerType" = @__type_0
+2026-03-09 10:23:04.031 +01:00 [INF] [18] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Registering 2 scheduled notification rules
+2026-03-09 10:23:29.324 +01:00 [WRN] [18] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:23:29.328 +01:00 [INF] [18] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:23:29.332 +01:00 [INF] [18] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:23:29.334 +01:00 [INF] [18] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:23:29.336 +01:00 [INF] [18] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@__from_0='?' (DbType = DateTime), @__to_1='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."CreatedAt" >= @__from_0 AND "r"."CreatedAt" <= @__to_1
+2026-03-09 10:23:29.339 +01:00 [INF] [18] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:23:29.341 +01:00 [INF] [18] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:24:00.008 +01:00 [DBG] [18] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:24:00.0084075+00:00"
+2026-03-09 10:24:00.015 +01:00 [INF] [18] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."Status" = 5 AND "r"."NextRetryAt" <= rtrim(rtrim(strftime('%Y-%m-%d %H:%M:%f', 'now'), '0'), '.')
+ORDER BY "r"."Priority", "r"."NextRetryAt"
+2026-03-09 10:25:02.164 +01:00 [INF] [1] NotificationService.Infrastructure.Data.DatabaseSeeder | Seeding database...
+2026-03-09 10:25:02.790 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2026-03-09 10:25:02.975 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Templates" AS "t"
+    WHERE NOT ("t"."IsDeleted"))
+2026-03-09 10:25:02.983 +01:00 [INF] [1] NotificationService.Infrastructure.Data.DatabaseSeeder | Database already seeded. Skipping.
+2026-03-09 10:25:02.986 +01:00 [INF] [1]  | All workers registered. Host running.
+2026-03-09 10:25:03.061 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | ScheduleRegistrationWorker started
+2026-03-09 10:25:03.174 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (2ms) [Parameters=[@__type_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."Channel", "r"."CreatedAt", "r"."CronExpression", "r"."DefaultContext", "r"."DeliveryWindow", "r"."DeliveryWindowEnd", "r"."DeliveryWindowStart", "r"."Description", "r"."EventName", "r"."EventType", "r"."ExpiresAt", "r"."IsDeleted", "r"."IsEnabled", "r"."LastFiredAt", "r"."MaxRetries", "r"."Name", "r"."Priority", "r"."RecipientGroupId", "r"."Recipients", "r"."RetryDelay", "r"."RetryPolicy", "r"."ScheduledAt", "r"."TemplateId", "r"."ThrottleMaxPerDay", "r"."ThrottleMaxPerHour", "r"."TimeZone", "r"."TotalFired", "r"."TriggerType", "r"."UpdatedAt", "t0"."Id", "t0"."Body", "t0"."Channel", "t0"."CreatedAt", "t0"."Description", "t0"."IsActive", "t0"."IsDeleted", "t0"."LayoutName", "t0"."Name", "t0"."Subject", "t0"."Tags", "t0"."Type", "t0"."UpdatedAt", "t0"."Version"
+FROM "Rules" AS "r"
+INNER JOIN (
+    SELECT "t"."Id", "t"."Body", "t"."Channel", "t"."CreatedAt", "t"."Description", "t"."IsActive", "t"."IsDeleted", "t"."LayoutName", "t"."Name", "t"."Subject", "t"."Tags", "t"."Type", "t"."UpdatedAt", "t"."Version"
+    FROM "Templates" AS "t"
+    WHERE NOT ("t"."IsDeleted")
+) AS "t0" ON "r"."TemplateId" = "t0"."Id"
+WHERE NOT ("r"."IsDeleted") AND "r"."IsEnabled" AND "r"."TriggerType" = @__type_0
+2026-03-09 10:25:03.187 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Registering 2 scheduled notification rules
+2026-03-09 10:25:03.195 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Scheduled rule 'Daily Health Report' ["5303496f-7247-4d51-bb72-27931c2329b5"] cron='0 0 8 * * ?' tz=UTC
+2026-03-09 10:25:03.197 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Scheduled rule 'Weekly Maintenance Reminder' ["d573f290-4adf-4db0-8187-2d2fe1afa0b9"] cron='0 0 18 ? * 1' tz=UTC
+2026-03-09 10:25:03.201 +01:00 [INF] [1] NotificationService.Worker.Workers.EventListenerWorker | EventListenerWorker started. Poll interval: 5s
+2026-03-09 10:25:03.205 +01:00 [INF] [1] NotificationService.Worker.Workers.HealthMonitorWorker | HealthMonitorWorker started. Interval: "00:01:00"
+2026-03-09 10:26:00.048 +01:00 [DBG] [5] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:26:00.0226976+00:00"
+2026-03-09 10:26:00.132 +01:00 [INF] [5] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."Status" = 5 AND "r"."NextRetryAt" <= rtrim(rtrim(strftime('%Y-%m-%d %H:%M:%f', 'now'), '0'), '.')
+ORDER BY "r"."Priority", "r"."NextRetryAt"
+2026-03-09 10:26:08.302 +01:00 [WRN] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:26:08.306 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:26:08.308 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:26:08.309 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:26:08.324 +01:00 [INF] [8] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (1ms) [Parameters=[@__from_0='?' (DbType = DateTime), @__to_1='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."CreatedAt" >= @__from_0 AND "r"."CreatedAt" <= @__to_1
+2026-03-09 10:26:08.329 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:26:08.333 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0
+2026-03-09 10:27:00.018 +01:00 [DBG] [8] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:27:00.0157885+00:00"
+2026-03-09 10:27:00.052 +01:00 [INF] [8] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."Status" = 5 AND "r"."NextRetryAt" <= rtrim(rtrim(strftime('%Y-%m-%d %H:%M:%f', 'now'), '0'), '.')
+ORDER BY "r"."Priority", "r"."NextRetryAt"
+2026-03-09 10:27:13.357 +01:00 [WRN] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Email" UNHEALTHY: The operation has timed out.
+2026-03-09 10:27:13.361 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Sms" healthy (0ms)
+2026-03-09 10:27:13.362 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Webhook" healthy (0ms)
+2026-03-09 10:27:13.363 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Channel "Slack" healthy (0ms)
+2026-03-09 10:27:13.365 +01:00 [INF] [8] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[@__from_0='?' (DbType = DateTime), @__to_1='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."CreatedAt" >= @__from_0 AND "r"."CreatedAt" <= @__to_1
+2026-03-09 10:27:13.367 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Stats (last 1h): Total=0 Sent=0 Failed=0 Retrying=0 DeliveryRate=0.0%
+2026-03-09 10:27:13.369 +01:00 [INF] [8] NotificationService.Worker.Workers.HealthMonitorWorker | Cumulative metrics: Dispatched=0 Delivered=0 Failed=0 Retries=0

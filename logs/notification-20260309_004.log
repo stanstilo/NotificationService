@@ -1,0 +1,55 @@
+2026-03-09 10:31:31.799 +01:00 [INF] [1] NotificationService.Infrastructure.Data.DatabaseSeeder | Seeding database...
+2026-03-09 10:31:32.478 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2026-03-09 10:31:32.677 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Templates" AS "t"
+    WHERE NOT ("t"."IsDeleted"))
+2026-03-09 10:31:32.684 +01:00 [INF] [1] NotificationService.Infrastructure.Data.DatabaseSeeder | Database already seeded. Skipping.
+2026-03-09 10:31:32.685 +01:00 [INF] [1]  | All workers registered. Notification Service running...
+2026-03-09 10:31:32.747 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | ScheduleRegistrationWorker started
+2026-03-09 10:31:32.880 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (2ms) [Parameters=[@__type_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."Channel", "r"."CreatedAt", "r"."CronExpression", "r"."DefaultContext", "r"."DeliveryWindow", "r"."DeliveryWindowEnd", "r"."DeliveryWindowStart", "r"."Description", "r"."EventName", "r"."EventType", "r"."ExpiresAt", "r"."IsDeleted", "r"."IsEnabled", "r"."LastFiredAt", "r"."MaxRetries", "r"."Name", "r"."Priority", "r"."RecipientGroupId", "r"."Recipients", "r"."RetryDelay", "r"."RetryPolicy", "r"."ScheduledAt", "r"."TemplateId", "r"."ThrottleMaxPerDay", "r"."ThrottleMaxPerHour", "r"."TimeZone", "r"."TotalFired", "r"."TriggerType", "r"."UpdatedAt", "t0"."Id", "t0"."Body", "t0"."Channel", "t0"."CreatedAt", "t0"."Description", "t0"."IsActive", "t0"."IsDeleted", "t0"."LayoutName", "t0"."Name", "t0"."Subject", "t0"."Tags", "t0"."Type", "t0"."UpdatedAt", "t0"."Version"
+FROM "Rules" AS "r"
+INNER JOIN (
+    SELECT "t"."Id", "t"."Body", "t"."Channel", "t"."CreatedAt", "t"."Description", "t"."IsActive", "t"."IsDeleted", "t"."LayoutName", "t"."Name", "t"."Subject", "t"."Tags", "t"."Type", "t"."UpdatedAt", "t"."Version"
+    FROM "Templates" AS "t"
+    WHERE NOT ("t"."IsDeleted")
+) AS "t0" ON "r"."TemplateId" = "t0"."Id"
+WHERE NOT ("r"."IsDeleted") AND "r"."IsEnabled" AND "r"."TriggerType" = @__type_0
+2026-03-09 10:31:32.890 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Registering 2 scheduled notification rules
+2026-03-09 10:31:32.894 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Scheduled rule 'Daily Health Report' ["5303496f-7247-4d51-bb72-27931c2329b5"] cron='0 0 8 * * ?' tz=UTC
+2026-03-09 10:31:32.894 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Scheduled rule 'Weekly Maintenance Reminder' ["d573f290-4adf-4db0-8187-2d2fe1afa0b9"] cron='0 0 18 ? * 1' tz=UTC
+2026-03-09 10:31:32.897 +01:00 [INF] [1] NotificationService.Worker.Workers.EventListenerWorker | EventListenerWorker started. Poll interval: 5s
+2026-03-09 10:31:40.965 +01:00 [INF] [1] NotificationService.Infrastructure.Data.DatabaseSeeder | Seeding database...
+2026-03-09 10:31:41.546 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2026-03-09 10:31:41.723 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Templates" AS "t"
+    WHERE NOT ("t"."IsDeleted"))
+2026-03-09 10:31:41.729 +01:00 [INF] [1] NotificationService.Infrastructure.Data.DatabaseSeeder | Database already seeded. Skipping.
+2026-03-09 10:31:41.730 +01:00 [INF] [1]  | All workers registered. Notification Service running...
+2026-03-09 10:31:41.784 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | ScheduleRegistrationWorker started
+2026-03-09 10:31:41.891 +01:00 [INF] [1] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (3ms) [Parameters=[@__type_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."Channel", "r"."CreatedAt", "r"."CronExpression", "r"."DefaultContext", "r"."DeliveryWindow", "r"."DeliveryWindowEnd", "r"."DeliveryWindowStart", "r"."Description", "r"."EventName", "r"."EventType", "r"."ExpiresAt", "r"."IsDeleted", "r"."IsEnabled", "r"."LastFiredAt", "r"."MaxRetries", "r"."Name", "r"."Priority", "r"."RecipientGroupId", "r"."Recipients", "r"."RetryDelay", "r"."RetryPolicy", "r"."ScheduledAt", "r"."TemplateId", "r"."ThrottleMaxPerDay", "r"."ThrottleMaxPerHour", "r"."TimeZone", "r"."TotalFired", "r"."TriggerType", "r"."UpdatedAt", "t0"."Id", "t0"."Body", "t0"."Channel", "t0"."CreatedAt", "t0"."Description", "t0"."IsActive", "t0"."IsDeleted", "t0"."LayoutName", "t0"."Name", "t0"."Subject", "t0"."Tags", "t0"."Type", "t0"."UpdatedAt", "t0"."Version"
+FROM "Rules" AS "r"
+INNER JOIN (
+    SELECT "t"."Id", "t"."Body", "t"."Channel", "t"."CreatedAt", "t"."Description", "t"."IsActive", "t"."IsDeleted", "t"."LayoutName", "t"."Name", "t"."Subject", "t"."Tags", "t"."Type", "t"."UpdatedAt", "t"."Version"
+    FROM "Templates" AS "t"
+    WHERE NOT ("t"."IsDeleted")
+) AS "t0" ON "r"."TemplateId" = "t0"."Id"
+WHERE NOT ("r"."IsDeleted") AND "r"."IsEnabled" AND "r"."TriggerType" = @__type_0
+2026-03-09 10:31:41.900 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Registering 2 scheduled notification rules
+2026-03-09 10:31:41.905 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Scheduled rule 'Daily Health Report' ["5303496f-7247-4d51-bb72-27931c2329b5"] cron='0 0 8 * * ?' tz=UTC
+2026-03-09 10:31:41.906 +01:00 [INF] [1] NotificationService.Worker.Workers.ScheduleRegistrationWorker | Scheduled rule 'Weekly Maintenance Reminder' ["d573f290-4adf-4db0-8187-2d2fe1afa0b9"] cron='0 0 18 ? * 1' tz=UTC
+2026-03-09 10:31:41.908 +01:00 [INF] [1] NotificationService.Worker.Workers.EventListenerWorker | EventListenerWorker started. Poll interval: 5s
+2026-03-09 10:31:41.911 +01:00 [INF] [1] NotificationService.Worker.Workers.HealthMonitorWorker | HealthMonitorWorker started. Interval: "00:01:00"
+2026-03-09 10:32:00.053 +01:00 [DBG] [7] NotificationService.Infrastructure.Jobs.RetryProcessorJob | RetryProcessorJob executing at "2026-03-09T09:32:00.0136555+00:00"
+2026-03-09 10:32:00.142 +01:00 [INF] [7] Microsoft.EntityFrameworkCore.Database.Command | Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "r"."Id", "r"."AttemptCount", "r"."Body", "r"."Channel", "r"."CorrelationId", "r"."CreatedAt", "r"."DeliveredAt", "r"."ErrorMessage", "r"."ExpiresAt", "r"."ExternalMessageId", "r"."IsDeleted", "r"."Metadata", "r"."NextRetryAt", "r"."Priority", "r"."Recipient", "r"."RuleId", "r"."SentAt", "r"."Status", "r"."Subject", "r"."TriggerEventId", "r"."UpdatedAt"
+FROM "Records" AS "r"
+WHERE NOT ("r"."IsDeleted") AND "r"."Status" = 5 AND "r"."NextRetryAt" <= rtrim(rtrim(strftime('%Y-%m-%d %H:%M:%f', 'now'), '0'), '.')
+ORDER BY "r"."Priority", "r"."NextRetryAt"
